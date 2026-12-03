@@ -1,0 +1,59 @@
+{
+  "name": "SynaptiQ",
+  "symbol": "S7NQ",
+  "description": "SynaptiQ (S7NQ) is a digital token project built on the Solana blockchain, focused on blockchain innovation, decentralized technology, and next-generation digital ecosystems.",
+  "image": "https://raw.githubusercontent.com/dafallh85/SynaptiQ-S7NQ/main/LOOJO%20%282%29.png",
+  "external_url": "https://github.com/dafallh85/SynaptiQ-S7NQ",
+  "decimals": 9,
+  "network": "Solana Mainnet",
+  "chain": "Solana",
+  "mint_address": "7bmTEMLuDJ5mCPjM2VxXtjL1N1ybsmktwcRG3wZv2xK8",
+  "total_supply": "1000000000",
+  "token_standard": "SPL Token",
+  "supply_type": "Fixed Supply",
+  "repository": "https://github.com/dafallh85/SynaptiQ-S7NQ",
+  "explorer": "https://solscan.io/token/7bmTEMLuDJ5mCPjM2VxXtjL1N1ybsmktwcRG3wZv2xK8",
+  "attributes": [
+    {
+      "trait_type": "Blockchain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana Mainnet"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Supply",
+      "value": "1,000,000,000"
+    },
+    {
+      "trait_type": "Decimals",
+      "value": 9
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/dafallh85/SynaptiQ-S7NQ/main/LOOJO%20%282%29.png",
+        "type": "image/png"
+      }
+    ]
+  },
+  "project": {
+    "name": "SynaptiQ",
+    "symbol": "S7NQ",
+    "blockchain": "Solana",
+    "network": "Mainnet",
+    "mint_address": "7bmTEMLuDJ5mCPjM2VxXtjL1N1ybsmktwcRG3wZv2xK8",
+    "total_supply": "1000000000",
+    "decimals": 9,
+    "repository": "https://github.com/dafallh85/SynaptiQ-S7NQ",
+    "logo_format": "PNG",
+    "explorer": "https://solscan.io/token/7bmTEMLuDJ5mCPjM2VxXtjL1N1ybsmktwcRG3wZv2xK8"
+  }
+}
