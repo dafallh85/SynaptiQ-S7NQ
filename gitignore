@@ -1,0 +1,22 @@
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+*.swo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and wallet files
+*.pem
+*.key
+id_rsa
+id_ed25519
